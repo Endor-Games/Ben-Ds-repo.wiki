@@ -1,1 +1,14 @@
-TODO
+An initial collaboration between all team mates took place to begin to outline what end game we would all enjoy creating. With all members requirements brought together we were able to draft an initial requirements document that outlined the minimum requirements that our game engine would be required to meet in order to fulfill the vast majority of all users needs.
+
+From this, all members began their initial research and development. All members began to explore frameworks and base systems that could be used to build the foundation of the framework for the engine. The initial candidates were as follows:
+
+* **[DirectX11](https://docs.microsoft.com/en-us/windows/win32/direct3d11/atoc-dx-graphics-direct3d-11):** The most promising candidate presented at the beginning was to build a framework using DirectX11 as a number of members of the team have been using it for a number of members and had begun to come accustom to it and how to use it effectively.
+However, this was later ruled out as an option as, while powerful, it seemed this system was overtly complex and took a higher amount of time to develop for. As such this system was ruled out considering the available time constraints.
+
+* **[OpenGL](http://docs.gl/):** The next best alternative that was researched by another member of the team was OpenGL. OpenGL has served as an industry standard for multiple decades and offers a fast and simple way to interface with a system's graphics hardware. 
+However, when testing and researching, an analysis of other small community made bare-bones 2D game engines was conducted and after it was then concluded that, while many of these small projects demonstrated a number of tools that could be useful later on, the simple issue was that OpenGL was still too verbose and required too much time to develop with. As such research into alternate systems continued.
+
+* **[SDL2](https://www.libsdl.org/):** After more extensive research, one member suggested the use of the SDL2 (Simple DirectMedia Layer) library which has been known to offer a very simplistic API to create minimal 2D applications.
+After some initial research it was proven that the library offered a number of key advantages to create a minimal 2D game, such as many of its 1st party plugins/extensions that simplify tasks such as image or audio loading.
+
+Once it was proposed to the team and all team members agreed that SDL2 offered the most promising feature set considering the time available, it was unanimously agreed that SDl2 was the system of choice to create our engine with. From this we further extended talks on other development tools that could be used to streamline the development workflow, such as [Premake](https://premake.github.io/) which is a build configuration tool.
