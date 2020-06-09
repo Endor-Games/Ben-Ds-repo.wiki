@@ -7,5 +7,5 @@ The primitive concept of the module requires the creation of a game engine, howe
 
  - [🏁 Preparation](https://github.com/Endor-Games/Ben-Ds-repo/wiki/%F0%9F%8F%81-Preparation)
  - [🔍 Research](https://github.com/Endor-Games/Ben-Ds-repo/wiki/%F0%9F%94%8D-Research)
- - [📐 Prototyping](https://github.com/Endor-Games/Ben-Ds-repo/wiki/%F0%9F%93%90-Prototyping)
- - [🔨 Production](https://github.com/Endor-Games/Ben-Ds-repo/wiki/%F0%9F%94%A8-Production)
+ - [🔨 Game Engine](https://github.com/Endor-Games/Ben-Ds-repo/wiki/%F0%9F%94%A8-Production)
+ - [📦 Standalone](https://github.com/Endor-Games/Ben-Ds-repo/wiki/%F0%9F%93%90-Standalone)
